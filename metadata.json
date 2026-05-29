@@ -1,0 +1,6 @@
+{
+  "name": "Digital Marketing SaaS Platform",
+  "description": "Plataforma tudo-em-um para gerenciamento de marketing digital, campanhas, projetos, editores multimídia e automações com IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
